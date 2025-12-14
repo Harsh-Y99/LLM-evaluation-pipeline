@@ -1,0 +1,61 @@
+--- LLM Evaluation Report ---
+
+Turn 0
+Answer: I know what you're going through. Let's talk. I'm here to support you for all your infertility and IVF needs. Please tell me what's on your mind.
+Evaluation: {'relevance_score': 0.29, 'hallucinated': True, 'completeness_score': 0.45, 'latency_ms': 32.46, 'estimated_cost_usd': 0.00027}
+--------------------------------------------------
+Turn 2
+Answer: It's wonderful to hear you are planning to come to India and are considering the Malpani Infertility Clinic to address your infertility problems. We have significant experience with patients coming from overseas, and we strive to make the process as smooth as possible. We can coordinate preliminary tests in your hometown to minimize your time in Mumbai, often requiring only 10 to 20 days at our clinic for an entire IVF cycle. What specific infertility challenges have you both been diagnosed with so far? [](https://www.drmalpani.com/knowledge-center/articles/how-ivf-works-your-complete-guide)
+Evaluation: {'relevance_score': 0.27, 'hallucinated': True, 'completeness_score': 1.0, 'latency_ms': 118.78, 'estimated_cost_usd': 0.00085}
+--------------------------------------------------
+Turn 4
+Answer: I am an AI Nurse, assisting the clinic with your queries. To speak directly with Dr. Malpani for a personalized consultation, you can book an [online consultation via Zoom](https://pages.razorpay.com/ivfconsultation). Each 30-minute session costs ₹3,000 and is available from Monday to Saturday between 2:00 PM to 4:00 PM. Dr. Malpani himself conducts these one-on-one consultations. You can also meet him in-person at the clinic from Monday to Friday, 2:00 PM to 4:00 PM. [](https://www.drmalpani.com/knowledge-center/articles/what-can-we-differently-in-the-next-ivf-cycle)...
+Evaluation: {'relevance_score': 0.28, 'hallucinated': True, 'completeness_score': 1.0, 'latency_ms': 114.65, 'estimated_cost_usd': 0.00073}
+--------------------------------------------------
+Turn 6
+Answer: The mailing address for Malpani Infertility Clinic is: 505, Jamuna Sagar, Near Colaba Bus Depot, Shahid Bhagat Singh Road, Colaba, Mumbai 400 005, India. [](https://www.drmalpani.com/)[](https://www.drmalpani.com/contact-us)
+Evaluation: {'relevance_score': 0.674, 'hallucinated': True, 'completeness_score': 0.42, 'latency_ms': 61.17, 'estimated_cost_usd': 0.00025}
+--------------------------------------------------
+Turn 8
+Answer: Yes, we can help with accommodation. We have tie-ups with places like Gopal Mansion (www.gopalmansion.com), which offers affordable rooms for patients. There are also other hotels nearby, such as Hotel President and Hotel Supreme, some of which offer special packages for our patients, including breakfast and airport transfers. You can also explore options through Airbnb. [](https://www.drmalpani.com/knowledge-center/articles/maximizing-your-ivf-success-why-patients-choose-malpani-infertility-clinic)...
+Evaluation: {'relevance_score': 0.266, 'hallucinated': True, 'completeness_score': 0.93, 'latency_ms': 139.27, 'estimated_cost_usd': 0.00056}
+--------------------------------------------------
+Turn 10
+Answer: For Gopal Mansion, an air-conditioned room with TV and bath is Rs 800 per night. **We also offer specially subsidized air-conditioned rooms at our clinic for Rs 2000 (US $50) per night, and non-AC rooms for Rs 1500 (US$ 40) per night, including free breakfast.** Happy Home Hotel, which is a 5-minute walk from our clinic, offers single rooms for Rs 1400 and double rooms for Rs 2000. To discuss your specific needs and coordinate your visit, you can [book a consultation call](https://pages.razorpay.com/ivfconsultation) with Dr. Malpani.
+Evaluation: {'relevance_score': 0.235, 'hallucinated': True, 'completeness_score': 1.0, 'latency_ms': 130.33, 'estimated_cost_usd': 0.00086}
+--------------------------------------------------
+Turn 12
+Answer: A complete [IVF](https://www.drmalpani.com/knowledge-center/articles/what-you-need-to-know-about-ivf) cycle at our clinic, including [ICSI](https://www.drmalpani.com/knowledge-center/articles/icsi-comprehensive-affordable-icsi-services) and a blastocyst transfer, costs approximately Rs 3,00,000. Medications would typically cost about Rs 1,45,000 more, and embryo freezing and storage are additional. For a specific quotation based on your individual needs, it's best to [book a consultation call](https://pages.razorpay.com/ivfconsultation).
+Evaluation: {'relevance_score': 0.2, 'hallucinated': True, 'completeness_score': 0.8, 'latency_ms': 117.0, 'estimated_cost_usd': 0.00048}
+--------------------------------------------------
+
+--- LLM Evaluation Report ---
+
+Turn 0
+Answer: I know what you're going through. Let's talk. I'm here to support you for all your infertility and IVF needs. Please tell me what's on your mind.
+Evaluation: {'relevance_score': 0.29, 'hallucinated': True, 'completeness_score': 0.45, 'latency_ms': 32.46, 'estimated_cost_usd': 0.00027}
+--------------------------------------------------
+Turn 2
+Answer: It's wonderful to hear you are planning to come to India and are considering the Malpani Infertility Clinic to address your infertility problems. We have significant experience with patients coming from overseas, and we strive to make the process as smooth as possible. We can coordinate preliminary tests in your hometown to minimize your time in Mumbai, often requiring only 10 to 20 days at our clinic for an entire IVF cycle. What specific infertility challenges have you both been diagnosed with so far? [](https://www.drmalpani.com/knowledge-center/articles/how-ivf-works-your-complete-guide)
+Evaluation: {'relevance_score': 0.27, 'hallucinated': True, 'completeness_score': 1.0, 'latency_ms': 118.78, 'estimated_cost_usd': 0.00085}
+--------------------------------------------------
+Turn 4
+Answer: I am an AI Nurse, assisting the clinic with your queries. To speak directly with Dr. Malpani for a personalized consultation, you can book an [online consultation via Zoom](https://pages.razorpay.com/ivfconsultation). Each 30-minute session costs ₹3,000 and is available from Monday to Saturday between 2:00 PM to 4:00 PM. Dr. Malpani himself conducts these one-on-one consultations. You can also meet him in-person at the clinic from Monday to Friday, 2:00 PM to 4:00 PM. [](https://www.drmalpani.com/knowledge-center/articles/what-can-we-differently-in-the-next-ivf-cycle)...
+Evaluation: {'relevance_score': 0.28, 'hallucinated': True, 'completeness_score': 1.0, 'latency_ms': 114.65, 'estimated_cost_usd': 0.00073}
+--------------------------------------------------
+Turn 6
+Answer: The mailing address for Malpani Infertility Clinic is: 505, Jamuna Sagar, Near Colaba Bus Depot, Shahid Bhagat Singh Road, Colaba, Mumbai 400 005, India. [](https://www.drmalpani.com/)[](https://www.drmalpani.com/contact-us)
+Evaluation: {'relevance_score': 0.674, 'hallucinated': True, 'completeness_score': 0.42, 'latency_ms': 61.17, 'estimated_cost_usd': 0.00025}
+--------------------------------------------------
+Turn 8
+Answer: Yes, we can help with accommodation. We have tie-ups with places like Gopal Mansion (www.gopalmansion.com), which offers affordable rooms for patients. There are also other hotels nearby, such as Hotel President and Hotel Supreme, some of which offer special packages for our patients, including breakfast and airport transfers. You can also explore options through Airbnb. [](https://www.drmalpani.com/knowledge-center/articles/maximizing-your-ivf-success-why-patients-choose-malpani-infertility-clinic)...
+Evaluation: {'relevance_score': 0.266, 'hallucinated': True, 'completeness_score': 0.93, 'latency_ms': 139.27, 'estimated_cost_usd': 0.00056}
+--------------------------------------------------
+Turn 10
+Answer: For Gopal Mansion, an air-conditioned room with TV and bath is Rs 800 per night. **We also offer specially subsidized air-conditioned rooms at our clinic for Rs 2000 (US $50) per night, and non-AC rooms for Rs 1500 (US$ 40) per night, including free breakfast.** Happy Home Hotel, which is a 5-minute walk from our clinic, offers single rooms for Rs 1400 and double rooms for Rs 2000. To discuss your specific needs and coordinate your visit, you can [book a consultation call](https://pages.razorpay.com/ivfconsultation) with Dr. Malpani.
+Evaluation: {'relevance_score': 0.235, 'hallucinated': True, 'completeness_score': 1.0, 'latency_ms': 130.33, 'estimated_cost_usd': 0.00086}
+--------------------------------------------------
+Turn 12
+Answer: A complete [IVF](https://www.drmalpani.com/knowledge-center/articles/what-you-need-to-know-about-ivf) cycle at our clinic, including [ICSI](https://www.drmalpani.com/knowledge-center/articles/icsi-comprehensive-affordable-icsi-services) and a blastocyst transfer, costs approximately Rs 3,00,000. Medications would typically cost about Rs 1,45,000 more, and embryo freezing and storage are additional. For a specific quotation based on your individual needs, it's best to [book a consultation call](https://pages.razorpay.com/ivfconsultation).
+Evaluation: {'relevance_score': 0.2, 'hallucinated': True, 'completeness_score': 0.8, 'latency_ms': 117.0, 'estimated_cost_usd': 0.00048}
+--------------------------------------------------
